@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
-};
+  transpilePackages: ['phaser']
+}
 
-export default nextConfig;
+export default nextConfig
