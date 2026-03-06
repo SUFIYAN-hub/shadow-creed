@@ -2,5 +2,4 @@
 const nextConfig = {
   transpilePackages: ['phaser']
 }
-
 export default nextConfig
